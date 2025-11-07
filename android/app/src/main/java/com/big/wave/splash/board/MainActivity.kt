@@ -1,4 +1,4 @@
-package com.bigwavesplashboard
+package com.big.wave.splash.board
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

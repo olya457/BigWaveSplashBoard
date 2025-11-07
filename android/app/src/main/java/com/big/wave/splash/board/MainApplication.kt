@@ -1,4 +1,4 @@
-package com.bigwavesplashboard
+package com.big.wave.splash.board
 
 import android.app.Application
 import com.facebook.react.PackageList
