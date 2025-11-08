@@ -24,7 +24,7 @@ function StrokeTitle({
   text,
   size,
   stroke = '#27D469',
-  fill = '#FFFFFF',
+  fill = '#020202ff',
   offset = 1.2,
 }: {
   text: string;
@@ -172,7 +172,7 @@ const styles = StyleSheet.create({
     paddingVertical: 18,
   },
   blockTitle: {
-    color: '#FFFFFF',
+    color: '#020202ff',
     fontWeight: '900',
     textAlign: 'center',
     letterSpacing: 0.5,

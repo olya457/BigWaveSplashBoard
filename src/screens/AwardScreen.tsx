@@ -185,7 +185,7 @@ export default function AwardScreen({ navigation, route }: Props) {
           <Image source={ICON_BACK} style={{ width: 28, height: 28, resizeMode: 'contain' }} />
         </Pressable>
         <Animated.View style={{ opacity: titleOpacity, transform: [{ translateY: titleY }] }}>
-          <StrokeTitle text="AWARD" fontSize={26 * scale} strokeColor="#27D469" textColor="#FFFFFF" offset={1.2} />
+          <StrokeTitle text="AWARD" fontSize={26 * scale} strokeColor="#27D469" textColor="#020202ff" offset={1.2} />
         </Animated.View>
 
         <View style={{ width: 28 }} />
@@ -272,7 +272,7 @@ export default function AwardScreen({ navigation, route }: Props) {
 }
 
 function StrokeTitle({
-  text, fontSize, strokeColor = '#27D469', textColor = '#FFFFFF', offset = 1,
+  text, fontSize, strokeColor = '#27D469', textColor = '#020202ff', offset = 1,
 }: { text: string; fontSize: number; strokeColor?: string; textColor?: string; offset?: number }) {
   const base = { position: 'absolute' as const, fontWeight: '900' as const, letterSpacing: 1, fontSize };
   return (

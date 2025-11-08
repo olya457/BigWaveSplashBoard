@@ -227,7 +227,7 @@ const styles = StyleSheet.create({
   },
   backBtn: { width: 28, height: 28, alignItems: 'center', justifyContent: 'center' },
   titleCustom: {
-    color: '#FFFFFF',
+    color: '#020202ff',
     fontWeight: '900',
     letterSpacing: 1,
     textShadowColor: '#8BFFB8',

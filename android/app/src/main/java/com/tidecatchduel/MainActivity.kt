@@ -1,4 +1,4 @@
-package com.fishduelsplash
+package com.tidecatchduel
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

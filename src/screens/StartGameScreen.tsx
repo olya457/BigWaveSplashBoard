@@ -223,7 +223,7 @@ const styles = StyleSheet.create({
   headerTitle: {
     flex: 1,
     textAlign: 'center',
-    color: '#FFFFFF',
+    color: '#020202ff',
     fontWeight: '900',
     fontSize: 22,
     textShadowColor: GREEN,
