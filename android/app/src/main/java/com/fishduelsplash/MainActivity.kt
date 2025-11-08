@@ -1,4 +1,4 @@
-package com.big.wave.splash.board
+package com.fishduelsplash
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

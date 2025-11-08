@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.big.wave.splash.board"
+    namespace "com.fishduelsplash"
     defaultConfig {
-        applicationId "com.big.wave.splash.board"
+        applicationId "com.fishduelsplash"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

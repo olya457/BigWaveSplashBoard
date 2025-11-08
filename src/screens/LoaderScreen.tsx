@@ -119,11 +119,11 @@ const LoaderScreen: React.FC<Props> = ({ navigation }) => {
   const fishW = baseFishW * 1.5;
   const fishH = baseFishH * 1.5;
 
-  const translateX = useRef(new Animated.Value(-fishW)).current;
+  const translateX = useRef(new Animated.Value(width)).current; 
 
   useEffect(() => {
     Animated.timing(translateX, {
-      toValue: width + fishW,
+      toValue: -fishW,
       duration: 5000,
       easing: Easing.inOut(Easing.quad),
       useNativeDriver: true,
@@ -152,7 +152,7 @@ const LoaderScreen: React.FC<Props> = ({ navigation }) => {
             width: fishW,
             height: fishH,
             top: height * 0.42 - fishH / 2,
-            transform: [{ translateX }],
+            transform: [{ translateX }], 
           },
         ]}
       />
